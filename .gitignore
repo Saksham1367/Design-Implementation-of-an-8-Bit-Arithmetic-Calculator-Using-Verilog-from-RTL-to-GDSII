@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Simulation build artefacts
+sim_build/
+results.xml
+*.vcd
+*.vvp
+*.wdb
+*.wlf
+*.jou
+xsim.dir/
+.Xil/
+
+# Vivado project build output (regenerate from rtl/ and constraints/)
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.str
+vivado*.log
+vivado*.jou
+vivado*.backup.*
+
+# OpenLane run directories: hundreds of megabytes per run. The sign-off
+# reports and final artefacts that matter are committed under openlane/.
+runs/
+tmp/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

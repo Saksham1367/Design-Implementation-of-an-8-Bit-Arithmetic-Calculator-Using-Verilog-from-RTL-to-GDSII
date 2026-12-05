@@ -1,0 +1,29 @@
+C:\Users\saksh\Desktop\Minor Project-Calculator(RTL TO GDS11)\tb\run_sim.py:83: DeprecationWarning: Simulator.build *verilog_sources* parameter is deprecated. Use the language-agnostic *sources* parameter instead.
+  runner.build(
+     -.--ns INFO     gpi                                ..mbed\gpi_embed.cpp:94   in _embed_init_python              Using Python 3.13.0rc1 interpreter at C:\Users\saksh\AppData\Local\Programs\Python\Python313\python.exe
+     -.--ns INFO     gpi                                ..\gpi\GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (devel)
+     0.00ns WARNING  py.warnings                        C:\Users\saksh\AppData\Roaming\Python\Python313\site-packages\cocotb\_init.py:210: DeprecationWarning: RANDOM_SEED is deprecated in favor of COCOTB_RANDOM_SEED
+                                                          warnings.warn(
+     0.00ns INFO     cocotb                             Seeding Python random module with supplied seed 20260831
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.1 from C:\Users\saksh\AppData\Roaming\Python\Python313\site-packages\cocotb
+     0.00ns WARNING  py.warnings                        C:\Users\saksh\AppData\Roaming\Python\Python313\site-packages\cocotb\_init.py:102: DeprecationWarning: COCOTB_TESTCASE is deprecated in favor of COCOTB_TEST_FILTER
+                                                          _setup_regression_manager()
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running test_calculator.test_exhaustive (1/1)
+                                                            Full sweep of every operand pair, for every operation.
+1310750.00ns INFO     cocotb.calculator_top              ADD: all 65536 operand pairs passed.
+2621470.00ns INFO     cocotb.calculator_top              SUB: all 65536 operand pairs passed.
+3932190.00ns INFO     cocotb.calculator_top              MUL: all 65536 operand pairs passed.
+11776030.00ns INFO     cocotb.calculator_top              DIV: all 65536 operand pairs passed.
+11776030.00ns INFO     cocotb.calculator_top              EXHAUSTIVE PASS -- 262144 operations checked.
+11776030.00ns INFO     cocotb.regression                  test_calculator.test_exhaustive passed
+11776030.00ns INFO     cocotb.regression                  *****************************************************************************************
+                                                          ** TEST                             STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                          *****************************************************************************************
+                                                          ** test_calculator.test_exhaustive   PASS    11776030.00         132.02      89195.80  **
+                                                          *****************************************************************************************
+                                                          ** TESTS=1 PASS=1 FAIL=0 SKIP=0              11776030.00         132.03      89194.50  **
+                                                          *****************************************************************************************
+
+JUnit results written to: C:\Users\saksh\Desktop\Minor Project-Calculator(RTL TO GDS11)\sim\results.xml

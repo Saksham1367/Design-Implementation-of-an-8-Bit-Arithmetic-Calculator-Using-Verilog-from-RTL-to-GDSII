@@ -1,0 +1,12 @@
+{
+  "DESIGN_NAME": "calculator_top",
+  "VERILOG_FILES": "dir::src/*.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 20,
+  "FP_CORE_UTIL": 40,
+  "PL_TARGET_DENSITY": 0.55,
+  "DIODE_INSERTION_STRATEGY": 3,
+  "RUN_KLAYOUT_XOR": 0,
+  "QUIT_ON_LVS_ERROR": 0,
+  "QUIT_ON_MAGIC_DRC": 0
+}

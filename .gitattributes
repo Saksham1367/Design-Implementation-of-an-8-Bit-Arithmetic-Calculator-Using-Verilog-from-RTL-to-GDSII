@@ -1,0 +1,26 @@
+# Normalise text in the repository, check out native on each platform.
+* text=auto
+
+# Hardware and tool outputs are text and should diff as such.
+*.v        text
+*.sv       text
+*.xdc      text
+*.sdc      text
+*.tcl      text
+*.ys       text
+*.rpt      text
+*.log      text
+*.def      text
+*.json     text
+*.md       text
+*.py       text
+*.ps1      text eol=crlf
+*.rb       text
+
+# Binaries: never touch.
+*.png      binary
+*.jpg      binary
+*.pdf      binary
+*.gds      binary
+*.pptx     binary
+*.docx     binary

@@ -1,0 +1,13 @@
+read_verilog rtl/full_adder.v
+read_verilog rtl/full_subtractor.v
+read_verilog rtl/ripple_carry_adder.v
+read_verilog rtl/ripple_borrow_subtractor.v
+read_verilog rtl/array_multiplier.v
+read_verilog rtl/restoring_divider.v
+read_verilog rtl/calculator_top.v
+hierarchy -top calculator_top -check
+synth -top calculator_top
+flatten
+opt_clean -purge
+stat
+write_verilog -noattr synth/calculator_top_netlist.v
